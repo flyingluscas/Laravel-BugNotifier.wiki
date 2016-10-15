@@ -32,7 +32,6 @@ The driver's class should implement the `FlyingLuscas\BugNotifier\Drivers\Driver
 See a full example of a custom driver class:
 
 ``` php
-use FlyingLuscas\BugNotifier\Drivers\Driver;
 use FlyingLuscas\BugNotifier\Drivers\DriverInterface;
 
 class MyCustomDriver implements DriverInterface
