@@ -27,7 +27,7 @@ The only mandatory configuration is the **driver**, you should pass the namespac
 
 Ok, now we need to create a new `class` for our custom driver.
 
-The driver's class should implement the `FlyingLuscas\BugNotifier\Drivers\DriverInterface`, you also can extend the `FlyingLuscas\BugNotifier\Drivers\Driver` base class, this base class will help you get the configurations of your custom driver, but is optional.
+The driver's class should implement the `FlyingLuscas\BugNotifier\Drivers\DriverInterface`.
 
 See a full example of a custom driver class:
 
