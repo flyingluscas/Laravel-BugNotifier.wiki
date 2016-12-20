@@ -1,4 +1,4 @@
-Since the version **2.x** of BugNotifier, it's possible to **create custom notification drivers**, see the steps below to create your own driver.
+BugNotifier allows you to **create custom notification drivers**, see the steps below to create your own driver.
 
 ## 1. Configuration
 
